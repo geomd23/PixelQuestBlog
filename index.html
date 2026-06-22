@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descripción del sitio -->
+    <meta name="description"
+        content="Blog dedicado a videojuegos con reseñas, comparativas y recomendaciones.">
+
+    <!-- Título de la página -->
+    <title>Pixel Quest Blog</title>
+
+    <!-- Fuente de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon (agregar cuando tengas el archivo) -->
+    <!-- <link rel="icon" href="img/favicon.png"> -->
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- Encabezado principal -->
+    <header>
+
+        <h1>Pixel Quest Blog</h1>
+
+        <p>
+            Explorando mundos virtuales, un juego a la vez.
+        </p>
+
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav aria-label="Menú principal">
+
+        <ul>
+
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#entradas">Entradas</a></li>
+            <li><a href="#tabla">Comparativa</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <div class="container">
+
+            <!-- Sección de bienvenida -->
+            <section id="inicio">
+
+                <h2>Bienvenido</h2>
+
+                <p>
+                    En este blog encontrarás información sobre algunos videojuegos
+                    que han marcado a millones de jugadores gracias a su historia,
+                    jugabilidad y diseño.
+                </p>
+
+            </section>
+
+            <!-- Entradas del blog -->
+            <section id="entradas">
+
+                <h2>Entradas del Blog</h2>
+
+                <div class="cards">
+
+                    <!-- Entrada 1 -->
+                    <article class="card">
+
+                        <h3>The Legend of Zelda: Breath of the Wild</h3>
+
+                        <img src="img/zelda.jpg"
+                            alt="Portada del videojuego Zelda Breath of the Wild"
+                            loading="lazy">
+
+                        <p>
+                            Un juego de aventura y exploración desarrollado por Nintendo,
+                            reconocido por ofrecer un enorme mundo abierto lleno de secretos.
+                        </p>
+
+                        <a href="https://zelda.nintendo.com/breath-of-the-wild/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Leer más
+
+                        </a>
+
+                    </article>
+
+                    <!-- Entrada 2 -->
+                    <article class="card">
+
+                        <h3>Minecraft</h3>
+
+                        <img src="img/minecraft.jpg"
+                            alt="Portada del videojuego Minecraft"
+                            loading="lazy">
+
+                        <p>
+                            Minecraft permite construir prácticamente cualquier cosa
+                            utilizando bloques mientras se explora un mundo generado
+                            de manera procedural.
+                        </p>
+
+                        <a href="https://www.minecraft.net/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Leer más
+
+                        </a>
+
+                    </article>
+
+                    <!-- Entrada 3 -->
+                    <article class="card">
+
+                        <h3>Hollow Knight</h3>
+
+                        <img src="img/hollow.jpg"
+                            alt="Portada del videojuego Hollow Knight"
+                            loading="lazy">
+
+                        <p>
+                            Un videojuego independiente que destaca por su excelente
+                            diseño artístico, su dificultad y una historia muy interesante.
+                        </p>
+
+                        <a href="https://www.hollowknight.com/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Leer más
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Tabla comparativa -->
+            <section id="tabla">
+
+                <h2>Comparativa de videojuegos</h2>
+
+                <table class="tabla-juegos">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Videojuego</th>
+                            <th>Género</th>
+                            <th>Año</th>
+                            <th>Mi calificación</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>Zelda BOTW</td>
+                            <td>Aventura</td>
+                            <td>2017</td>
+                            <td>10/10</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Minecraft</td>
+                            <td>Sandbox</td>
+                            <td>2011</td>
+                            <td>6.5/10</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Hollow Knight</td>
+                            <td>Metroidvania</td>
+                            <td>2017</td>
+                            <td>8.5/10</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- Video recomendado -->
+            <section id="video">
+
+                <h2>Trailer recomendado</h2>
+
+                <iframe
+                    class="video"
+                    src="https://www.youtube.com/embed/uHGShqcAHlQ?si=5iKxewQ6Om1g5xYZ"
+                    title="Trailer del videojuego"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+
+                </iframe>
+
+            </section>
+
+            <!-- Formulario -->
+            <section id="contacto">
+
+                <h2>Cuéntame cuál es tu videojuego favorito</h2>
+
+                <form
+                    id="formulario"
+                    class="formulario"
+                    aria-label="Formulario de contacto">
+
+                    <label for="nombre">Nombre</label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Escribe tu nombre"
+                        required>
+
+                    <label for="correo">Correo electrónico</label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="correo@ejemplo.com"
+                        required>
+
+                    <label for="juego">Videojuego favorito</label>
+
+                    <input
+                        type="text"
+                        id="juego"
+                        name="juego"
+                        required>
+
+                    <label for="mensaje">Comentario</label>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="5"
+                        placeholder="Escribe tu comentario..."
+                        required></textarea>
+
+                    <button class="btn" type="submit">
+
+                        Enviar comentario
+
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+
+        <p>
+            © 2026 Pixel Quest Blog
+        </p>
+
+        <p>
+            Proyecto realizado con HTML, CSS y JavaScript para fines educativos.
+        </p>
+
+    </footer>
+
+    <!-- Archivo JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+
+</html>
